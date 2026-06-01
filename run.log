@@ -1,0 +1,26 @@
+2026-06-01 19:13:49,287 - INFO - Job started
+2026-06-01 19:13:49,290 - INFO - Config loaded successfully | seed=42, window=5, version=v1
+2026-06-01 19:13:49,314 - ERROR - Job failed: Required column 'close' not found
+2026-06-01 19:15:41,814 - INFO - Job started
+2026-06-01 19:15:41,816 - INFO - Config loaded successfully | seed=42, window=5, version=v1
+2026-06-01 19:15:41,843 - ERROR - Job failed: Required column 'close' not found
+2026-06-01 19:16:00,949 - INFO - Job started
+2026-06-01 19:16:00,950 - INFO - Config loaded successfully | seed=42, window=5, version=v1
+2026-06-01 19:16:00,973 - ERROR - Job failed: Required column 'close' not found
+2026-06-01 20:32:43,057 - INFO - Job started
+2026-06-01 20:32:43,058 - INFO - Config loaded successfully | seed=42, window=5, version=v1
+2026-06-01 20:32:43,109 - ERROR - Job failed: Required column 'close' not found
+2026-06-01 20:36:26,223 - INFO - Job started
+2026-06-01 20:36:26,225 - INFO - Config loaded successfully | seed=42, window=5, version=v1
+2026-06-01 20:36:26,278 - INFO - Dataset loaded successfully | rows=10000
+2026-06-01 20:36:26,278 - INFO - Starting rolling mean computation
+2026-06-01 20:36:26,283 - INFO - Signal generation completed
+2026-06-01 20:36:26,284 - INFO - Metrics summary: {'version': 'v1', 'rows_processed': 10000, 'metric': 'signal_rate', 'value': 0.4989, 'latency_ms': 63, 'seed': 42, 'status': 'success'}
+2026-06-01 20:36:26,284 - INFO - Job completed successfully
+2026-06-01 20:51:05,188 - INFO - Job started
+2026-06-01 20:51:05,189 - INFO - Config loaded successfully | seed=42, window=5, version=v1
+2026-06-01 20:51:05,225 - INFO - Dataset loaded successfully | rows=10000
+2026-06-01 20:51:05,226 - INFO - Starting rolling mean computation
+2026-06-01 20:51:05,230 - INFO - Signal generation completed
+2026-06-01 20:51:05,231 - INFO - Metrics summary: {'version': 'v1', 'rows_processed': 10000, 'metric': 'signal_rate', 'value': 0.4989, 'latency_ms': 45, 'seed': 42, 'status': 'success'}
+2026-06-01 20:51:05,231 - INFO - Job completed successfully
