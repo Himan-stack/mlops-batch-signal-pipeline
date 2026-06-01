@@ -101,7 +101,14 @@ docker build -t mlops-task .
 docker run --rm mlops-task
 ```
 
----
+# Docker Output Behavior
+
+When running Docker, the application:
+
+- Prints metrics JSON to stdout
+- Generates run.log inside container
+- Generates metrics.json inside container
+- Exits with status code 0 on success
 
 # Configuration
 
@@ -173,3 +180,20 @@ Signal generation logic:
 * otherwise `signal = 0`
 
 The first `window - 1` rows naturally produce NaN rolling means and are handled consistently during signal computation.
+
+# CLI Usage
+
+python run.py \
+  --input data.csv \
+  --config config.yaml \
+  --output metrics.json \
+  --log-file run.log
+
+
+  # Design Decisions
+
+- Used rolling mean as a simple signal baseline for time-series analysis
+- Used YAML config for reproducibility and flexibility
+- Used logging for observability
+- Structured JSON metrics for machine-readable outputs
+- Docker used for environment consistency and deployment readiness
